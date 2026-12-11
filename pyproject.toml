@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "virtio-ring-reset-validator"
+version = "1.0.0"
+description = "Deterministic virtio/vhost generation-fencing, ring reset and SLO validator"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Feedback Task" }]
+dependencies = []
+
+[project.scripts]
+virtio-ring-reset-validator = "virtio_ring_reset_validator.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["virtio_ring_reset_validator*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
